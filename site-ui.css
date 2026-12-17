@@ -58,11 +58,10 @@ body:has(dialog[open]) {overflow:hidden}
 }
 @media(prefers-reduced-motion:reduce){
   #fw-splash {display:none}
-  #liq,.brand-motion,.qr,#rm {transition:none!important;animation:none!important}
+  #liq,.qr,#rm {transition:none!important;animation:none!important}
 }
 
 #mo:not([open]){display:none!important}
-.h2g>div:first-child>*,.hero2 .rc {animation:none!important;opacity:1!important;transform:none!important}
 
 #mo .tbs button:focus-visible,#mx:focus-visible {outline-offset:1px}
 #mo .md .l .ln {margin-top:12px!important}
