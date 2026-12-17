@@ -1,0 +1,75 @@
+/* Shared navigation and keyboard states */
+:focus-visible {outline:3px solid #174b91!important;outline-offset:3px;box-shadow:0 0 0 3px white!important}
+#pricing {scroll-margin-top:90px}
+.menu-key,.nl .compact-only {display:none}
+nav .nl a {white-space:nowrap}
+@media (max-width:1240px) {
+  nav.primary .wrap {display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative}
+  nav.primary .menu-key {display:inline-grid;place-items:center;min-width:44px;height:44px;border:1px solid #d3e0ef;border-radius:9px;background:white;color:#174b91;cursor:pointer;margin-left:auto}
+  nav.primary .menu-key[aria-expanded=true] {background:#eaf3ff}
+  nav.primary .nl {display:none}
+  nav.primary .nl.expanded {position:absolute;top:100%;right:0;display:flex;flex-direction:column;align-items:stretch;gap:0;background:white;padding:8px;border:1px solid #d3e0ef;border-radius:14px;box-shadow:0 12px 28px #10274822;width:min(320px,100%);max-height:calc(100dvh - 84px);overflow:auto;z-index:10}
+  nav.primary .nl.expanded a {display:flex;align-items:center;padding:10px 14px;min-height:44px;line-height:1.35;color:#253950}
+  nav.primary .nl.expanded a:hover,nav.primary .nl.expanded a:focus-visible {background:#edf5ff}
+  nav.primary .nl.expanded a:after {display:none}
+  nav.primary .nr {gap:10px;margin:0}
+}
+@media(max-width:540px){
+  nav.primary .wrap {width:100%;max-width:none;padding-inline:12px;gap:6px}
+  nav.primary .brand {gap:5px;margin:0;min-width:0}
+  nav.primary .brand img {width:25px;height:25px}
+  nav.primary .brand svg.fw {width:72px;height:auto}
+  nav.primary .nr {gap:6px}
+  nav.primary .nr .btn {font-size:14px;white-space:nowrap;min-height:44px;padding:9px 12px!important}
+  nav.primary .hg summary {padding-inline:3px;min-height:44px;display:flex;align-items:center;font-size:14px}
+  nav.primary .hg .hgl {display:none}
+  nav.primary .nl.expanded {right:10px;width:calc(100% - 20px)}
+}
+@media(max-width:379px){nav.primary .brand img{display:none}nav.primary .nr .btn{padding-inline:9px!important}}
+.legal-trail {display:flex;gap:14px;flex-wrap:wrap;font:500 14px/1.5 Inter,sans-serif;margin-bottom:14px}
+.legal-trail a {color:#16569d;text-decoration:underline;text-underline-offset:3px;padding-block:5px}
+.legal-trail [aria-current] {color:#374656;text-decoration:none}
+dialog#mo,dialog#lb {margin:0;border:0;width:100%;height:100%;max-width:none;max-height:none;color:inherit;box-sizing:border-box}
+dialog#mo::backdrop,dialog#lb::backdrop {background:transparent}
+dialog#mo[open],dialog#lb[open] {display:flex}
+body:has(dialog[open]) {overflow:hidden}
+#lb button {position:absolute;right:14px;top:14px;min-height:44px;padding:0 18px;border:0;border-radius:24px;background:white;color:#173a66;font:600 15px Inter,sans-serif;cursor:pointer;box-shadow:0 2px 12px #0004}
+#tog {min-height:44px}
+
+/* Household check and license request */
+.quiz-intro {color:#425366;font-size:.875rem;line-height:1.5}
+#rm {color:#344e70;font-size:.92rem;line-height:1.5}
+.plan-links {display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:18px}
+.plan-links a:not(.btn),.md .steps a {color:#155baf;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.plan-links a:not(.btn) {padding:10px 0}
+.md .lf input::placeholder {color:#5f6b7c;opacity:1}
+#mo .lf small,#mo .steps {color:#535b62;font:400 .78rem/1.45 Inter,sans-serif!important;text-transform:none;letter-spacing:normal}
+#mo .steps {margin:10px 0}
+#mo .fe,#mo .le {color:#a02020}
+#mo .lf :is(input,select):focus-visible {outline:2px solid #174b91!important;outline-offset:1px}
+#mo .tbs button {min-height:44px;min-width:48px}
+#mo .tbs button[aria-pressed=true] {color:#114d97;font-weight:700}
+@media(max-width:540px){
+  #mo .md .l {padding:16px 46px 16px 18px!important}
+  #mo .md .l>svg,#mo .md .l .uw {display:none!important}
+  #mo .md .l>* {margin-top:0!important}
+  #mo .md .r {padding-top:12px!important}
+  #mo .lf .lr {grid-template-columns:1fr!important}
+}
+@media(prefers-reduced-motion:reduce){
+  #fw-splash {display:none}
+  #liq,.brand-motion,.qr,#rm {transition:none!important;animation:none!important}
+}
+
+#mo:not([open]){display:none!important}
+.h2g>div:first-child>*,.hero2 .rc {animation:none!important;opacity:1!important;transform:none!important}
+
+#mo .tbs button:focus-visible,#mx:focus-visible {outline-offset:1px}
+#mo .md .l .ln {margin-top:12px!important}
+#mo .md .r #mx {width:36px;height:36px;top:6px;right:8px}
+@media(max-width:540px){
+  #mo .md .l h3 {display:none}
+  #mo .md .l .pbx {padding:0;border:0;background:none}
+  #mo .md .l .ln {margin-top:8px!important}
+  #mo .md .r #mx {top:calc(3vh + 10px);right:calc(50% - min(240px,47vw) + 10px)}
+}
